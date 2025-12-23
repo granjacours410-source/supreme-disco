@@ -5682,9 +5682,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@img/sharp-libvips-darwin-arm64@npm:^1.2.1":
-  version: 1.2.1
-  resolution: "@img/sharp-libvips-darwin-arm64@npm:1.2.1"
+"@img/sharp-libvips-darwin-arm64@npm:^1.2.4":
+  version: 1.2.4
+  resolution: "@img/sharp-libvips-darwin-arm64@npm:1.2.4"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
@@ -34135,7 +34135,7 @@ __metadata:
     "@expo/fingerprint": "npm:^0.15.0"
     "@expo/repack-app": "npm:^0.2.9"
     "@img/sharp-darwin-arm64": "npm:^0.34.3"
-    "@img/sharp-libvips-darwin-arm64": "npm:^1.2.1"
+    "@img/sharp-libvips-darwin-arm64": "npm:^1.2.4"
     "@img/sharp-libvips-linux-x64": "npm:^1.2.1"
     "@img/sharp-linux-x64": "npm:^0.34.3"
     "@keystonehq/bc-ur-registry-eth": "npm:^0.21.0"
